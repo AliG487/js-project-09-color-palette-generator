@@ -167,6 +167,7 @@ MIT License - Feel free to use this project!
 **Gohar Ali**
 
 - GitHub: [@AliG487](https://github.com/AliG487)
+- Email: engr.ali487@gmail.com
 
 ---
 
